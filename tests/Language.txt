@@ -1,0 +1,23 @@
+fib 6765
+Hello World x2
+Hello World x7
+Hello Terry x2
+six 654321
+prec 17 3 6
+size 6
+chain 1 0 2
+A B neg F
+even 1 0
+narrow -56
+big 15
+cat 4 -3 Niko -25536 size 27
+union 44 11
+grid 39 8
+list 3 65535 3
+ops 5 12 -3
+div -3 -1 -4
+unsigned 9223372036854775807 1 f
+logic 0 1 0 0
+loops 4
+fmt [   42] [42   ] [-0042] [FF] [AB] %
+OK
